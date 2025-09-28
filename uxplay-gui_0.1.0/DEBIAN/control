@@ -1,0 +1,6 @@
+Package: uxplay-gui
+Version: 0.1.0
+Architecture: all
+Maintainer: Gemini
+Depends: python3-tk, uxplay
+Description: A simple GUI for the UxPlay screen mirroring server.

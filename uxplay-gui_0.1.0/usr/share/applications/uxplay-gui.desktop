@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=UxPlay GUI
+Comment=A simple GUI for the UxPlay screen mirroring server.
+Exec=/usr/local/bin/uxplay_gui
+Icon=uxplay-gui
+Terminal=false
+Type=Application
+Categories=Utility;
